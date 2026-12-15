@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/matrices/common.py\"],\"why\":\"col_insert incorrectly calls _eval_row_insert instead of _eval_col_insert, causing misplacement of inserted columns\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4639, "tokens_out": 147, "seconds": 1.181903600692749, "cost": 0.00084155}

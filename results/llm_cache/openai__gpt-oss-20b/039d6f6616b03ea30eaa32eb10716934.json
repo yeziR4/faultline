@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sklearn/utils/validation.py\"],\"why\":\"The truth value error arises from the __repr__ logic that compares array parameters to defaults, which is implemented in the validation utilities handling estimator representations.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3596, "tokens_out": 292, "seconds": 1.4994440078735352, "cost": 0.00071644}

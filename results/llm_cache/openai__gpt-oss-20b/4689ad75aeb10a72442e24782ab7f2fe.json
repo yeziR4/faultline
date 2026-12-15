@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/db/models/constraints.py\"],\"why\":\"Add field existence validation in UniqueConstraint.__init__\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3301, "tokens_out": 82, "seconds": 1.265676736831665, "cost": 0.00059069}

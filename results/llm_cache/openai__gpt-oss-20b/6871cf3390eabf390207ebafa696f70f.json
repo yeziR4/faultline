@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/forms/formsets.py\"],\"why\":\"empty_form uses form_kwargs and causes KeyError when empty_permitted is passed\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3886, "tokens_out": 65, "seconds": 1.3929636478424072, "cost": 0.00068402}

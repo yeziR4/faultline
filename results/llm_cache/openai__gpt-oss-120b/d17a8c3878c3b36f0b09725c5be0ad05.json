@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"lib/matplotlib/legend.py\"],\n    \"why\": \"The Legend class __init__ is defined here, and adding a draggable keyword would require modifying this file\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3366, "tokens_out": 110, "seconds": 1.421583890914917, "cost": 0.0011888799999999998}

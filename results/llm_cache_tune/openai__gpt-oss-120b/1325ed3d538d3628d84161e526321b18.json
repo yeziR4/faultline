@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"astroid/node_classes.py\"],\n  \"why\": \"Statement is defined in astroid/nodes/node_classes.py but not re-exported in astroid/node_classes.py, leading to ImportError when imported from astroid.node_classes\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4406, "tokens_out": 310, "seconds": 1.9422006607055664, "cost": 0.0016740799999999999}

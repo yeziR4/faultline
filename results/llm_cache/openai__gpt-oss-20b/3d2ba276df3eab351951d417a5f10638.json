@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"astropy/modeling/separable.py\",\"astropy/modeling/core.py\"],\"why\":\"separability_matrix logic and CompoundModel handling are defined in these two files\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4075, "tokens_out": 57, "seconds": 1.3861606121063232, "cost": 0.00071327}

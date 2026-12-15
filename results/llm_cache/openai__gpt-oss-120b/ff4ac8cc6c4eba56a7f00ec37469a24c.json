@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"django/contrib/admin/views/autocomplete.py\"],\n    \"why\": \"Add a serialize_result method and use it in AutocompleteJsonView.get to allow result customization\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3573, "tokens_out": 89, "seconds": 1.2790393829345703, "cost": 0.0012422800000000001}

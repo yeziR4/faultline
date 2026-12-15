@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"src/_pytest/assertion/util.py\"],\n  \"why\": \"The assertion rewriting utilities handle expression formatting and need to be updated to unroll iterables for all/any to improve failure messages\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4315, "tokens_out": 100, "seconds": 1.2187995910644531, "cost": 0.00149495}

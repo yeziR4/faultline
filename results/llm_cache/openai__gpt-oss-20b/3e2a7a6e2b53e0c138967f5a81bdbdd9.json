@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/db/migrations/autodetector.py\"],\"why\":\"The deprecation warnings for index_together are triggered during migration squashing in autodetector, so editing this file will address the issue.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 2861, "tokens_out": 107, "seconds": 1.243985891342163, "cost": 0.0005248900000000001}

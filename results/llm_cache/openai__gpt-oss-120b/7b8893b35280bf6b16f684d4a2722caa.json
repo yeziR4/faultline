@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/printing/pretty.py\"],\n    \"why\": \"The inaccurate Unicode pretty\u2011printing of pi**(1/E) is caused by the Pow handling in the pretty printer\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4108, "tokens_out": 143, "seconds": 1.5233490467071533, "cost": 0.00145717}

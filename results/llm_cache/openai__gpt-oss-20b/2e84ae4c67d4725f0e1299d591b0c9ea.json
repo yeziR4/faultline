@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"seaborn/_core/scales.py\"],\"why\":\"The bug occurs in ContinuousBase._setup when boolean data causes subtraction errors; editing this file to cast boolean values to integers fixes the issue.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3927, "tokens_out": 126, "seconds": 1.7015430927276611, "cost": 0.0007129500000000001}

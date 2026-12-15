@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/contrib/admin/helpers.py\"],\n  \"why\": \"The bug originates from get_admin_url in helpers.py which uses reverse without current_app, causing wrong admin site URL\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3634, "tokens_out": 78, "seconds": 1.4653384685516357, "cost": 0.0012545999999999998}

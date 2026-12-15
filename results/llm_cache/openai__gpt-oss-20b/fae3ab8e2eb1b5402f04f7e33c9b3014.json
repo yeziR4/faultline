@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/core/management/templates.py\"],\"why\":\"The bug occurs in validate_name when called with a directory path that may have a trailing slash; stripping the slash before basename fixes the issue.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3056, "tokens_out": 82, "seconds": 1.1177477836608887, "cost": 0.00054904}

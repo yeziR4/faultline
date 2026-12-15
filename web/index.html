@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faultline: where does this bug live?</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b18;--mute:#6b675e;--line:#e2dfd6;--acc:#b4451f;--good:#1f7a4d;--goodbg:#e3f3ea;--bad:#a13a2a;--badbg:#f7e6e2;--chip:#efece4;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+header{padding:22px 28px 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:14px}
+header h1{margin:0;font-size:24px;letter-spacing:-.02em}header p{margin:0;color:var(--mute)}
+nav{padding:0 28px;display:flex;gap:6px;border-bottom:1px solid var(--line)}
+nav button{border:0;background:none;padding:10px 14px;font:inherit;color:var(--mute);cursor:pointer;border-bottom:2px solid transparent}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--acc);font-weight:600}
+main{padding:18px 28px 60px;max-width:1500px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card .k{color:var(--mute);font-size:12.5px}.card .v{font-size:26px;font-weight:650;letter-spacing:-.02em}.card .s{color:var(--mute);font-size:12.5px}
+.split{display:grid;grid-template-columns:340px 1fr;gap:16px;align-items:start}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.list{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.filters{display:flex;gap:6px;padding:10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+select,input,textarea{font:inherit;border:1px solid var(--line);border-radius:7px;padding:6px 8px;background:#fff;color:var(--ink)}
+.filters select,.filters input{flex:1;min-width:120px}
+.rows{max-height:72vh;overflow:auto}
+.row{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:9px 12px;cursor:pointer;font:inherit;color:inherit}
+.row:hover{background:#faf8f3}.row[aria-current=true]{background:#f3ede2}
+.row .id{font-family:var(--mono);font-size:12.5px}.row .t{color:var(--mute);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.b{display:inline-block;font-size:11px;border-radius:5px;padding:1px 6px;margin-right:4px;font-family:var(--mono)}
+.b.hit{background:var(--goodbg);color:var(--good)}.b.miss{background:var(--badbg);color:var(--bad)}.b.na{background:var(--chip);color:var(--mute)}
+.detail{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;min-height:300px}
+.detail h2{margin:0 0 4px;font-size:18px}.meta{color:var(--mute);font-size:13px;margin-bottom:10px}
+pre.issue{white-space:pre-wrap;background:#faf9f5;border:1px solid var(--line);border-radius:8px;padding:12px;max-height:230px;overflow:auto;font:12.5px/1.45 var(--mono)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}@media(max-width:1100px){.cols{grid-template-columns:1fr}}
+.cols h3{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.file{border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin-bottom:8px}
+.file.gold{border-color:var(--good);background:var(--goodbg)}
+.file .p{font-family:var(--mono);font-size:13px;word-break:break-all}.file .n{color:var(--mute);font-size:12px;float:right}
+.ev{margin-top:5px;font-size:12.5px;color:#3c3a34}.ev code{font-family:var(--mono);background:var(--chip);padding:1px 5px;border-radius:4px;font-size:12px}
+.ev .lab{color:var(--mute);display:inline-block;min-width:58px}
+.answer{border-left:3px solid var(--acc);padding:6px 10px;margin:8px 0;background:#fbf7f0;font-size:13.5px}
+.note{color:var(--mute);font-size:13px}.live{display:grid;gap:10px;max-width:980px}.live textarea{min-height:170px;font:13px/1.45 var(--mono)}
+button.go{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer;justify-self:start}
+button.go:disabled{opacity:.5}
+</style>
+</head>
+<body>
+<header><h1>Faultline</h1><p>Paste a bug report. See which file to open, and the path through the code graph that put it there, as of any commit.</p></header>
+<nav role="tablist">
+  <button role="tab" id="tab-bench" aria-selected="true">Benchmark explorer</button>
+  <button role="tab" id="tab-live" aria-selected="false">Try it live</button>
+</nav>
+<main>
+<section id="bench">
+  <div class="cards" id="cards"></div>
+  <div class="split">
+    <div class="list">
+      <div class="filters">
+        <select id="f-repo" aria-label="Repository"><option value="">All repositories</option></select>
+        <select id="f-out" aria-label="Outcome">
+          <option value="">Any outcome</option><option value="gw">Faultline right, vector wrong</option><option value="vw">Vector right, Faultline wrong</option>
+          <option value="both">Both right</option><option value="none">Both wrong</option>
+        </select>
+        <input id="f-q" placeholder="Search issue id or title" aria-label="Search">
+      </div>
+      <div class="rows" id="rows"></div>
+    </div>
+    <div class="detail" id="detail"><p class="note">Pick an issue on the left.</p></div>
+  </div>
+</section>
+<section id="live" hidden>
+  <div class="live">
+    <p class="note" id="live-note">This tab talks to the local app (<code>make demo</code>), which queries HydraDB directly.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <select id="l-repo" aria-label="Repository"></select>
+      <select id="l-commit" aria-label="Commit" style="min-width:260px"></select>
+    </div>
+    <textarea id="l-text" placeholder="Paste the bug report here"></textarea>
+    <button class="go" id="l-go">Find where it lives</button>
+    <div id="l-out"></div>
+  </div>
+</section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = (x) => (x == null ? "n/a" : (100 * x).toFixed(1) + "%");
+let issues = [], current = null;
+
+function badge(label, rank) {
+  if (rank === undefined) return "";
+  return `<span class="b ${rank === 1 ? "hit" : rank != null && rank <= 5 ? "na" : "miss"}" title="rank of the file the real fix changed">${label} ${rank == null ? "–" : "#" + rank}</span>`;
+}
+
+function fileCards(files, gold) {
+  return files.map((f, i) => {
+    const dec = (f.declares || []).map((d) => `<a href="${esc(d.url)}" target="_blank" rel="noopener"><code>${esc(d.name)}</code></a> <span class="note">line ${d.line}</span>`).join(", ");
+    const sim = (f.similar || []).map((c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener">lines ${c.a}-${c.b}</a>`).join(", ");
+    const how = f.graph_rank && f.vector_rank ? `graph #${f.graph_rank} · semantic #${f.vector_rank}` : f.graph_rank ? `graph #${f.graph_rank}` : f.vector_rank ? `semantic #${f.vector_rank}` : "";
+    const link = (f.linked || []).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"><code>${esc(l.from)}</code> ${esc(l.rel.toLowerCase())} <code>${esc(l.to)}</code></a>`).join("<br>");
+    return `<div class="file ${gold.includes(f.path) ? "gold" : ""}"><span class="n">#${i + 1}${how ? " · " + how : ""}</span>
+      <div class="p"><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.path)}</a></div>
+      ${dec ? `<div class="ev"><span class="lab">declares</span> ${dec}</div>` : ""}
+      ${link ? `<div class="ev"><span class="lab">linked</span> ${link}</div>` : ""}
+      ${sim ? `<div class="ev"><span class="lab">similar</span> ${sim}</div>` : ""}</div>`;
+  }).join("") || '<p class="note">Nothing found.</p>';
+}
+
+function chunkCards(chunks, gold) {
+  return chunks.map((c, i) => `<div class="file ${gold.includes(c.path) ? "gold" : ""}"><span class="n">#${i + 1} · similarity ${c.score}</span>
+    <div class="p"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.path)}</a> <span class="note">lines ${c.a}-${c.b}</span></div></div>`).join("") || '<p class="note">Nothing found.</p>';
+}
+
+async function openIssue(id) {
+  current = id;
+  document.querySelectorAll(".row").forEach((r) => r.setAttribute("aria-current", r.dataset.id === id));
+  const d = await (await fetch(`data/issue/${id}.json`)).json();
+  const ans = (s) => d.answers && d.answers[s] ? `<div class="answer"><b>${esc(d.answers[s].model)}</b> picked <code>${esc(d.answers[s].picked[0] || "nothing")}</code>${d.answers[s].why ? ": " + esc(d.answers[s].why) : ""}</div>` : "";
+  $("detail").innerHTML = `<h2>${esc(d.id)}</h2>
+    <div class="meta">${esc(d.repo)} as of commit <a href="https://github.com/${esc(d.repo)}/tree/${esc(d.commit)}" target="_blank" rel="noopener"><code>${esc(d.commit.slice(0, 10))}</code></a> (snapshot ${d.snapshot + 1} of ${d.snapshots}) ·
+      the real fix changed <code>${esc(d.gold.join(", "))}</code></div>
+    <pre class="issue">${esc(d.text)}</pre>
+    <div class="cols">
+      <div><h3>Faultline: code graph in HydraDB + semantic seeds</h3>${ans("faultline")}${fileCards(d.faultline, d.gold)}</div>
+      <div><h3>Vector RAG baseline</h3>${ans("vector")}${chunkCards(d.vector, d.gold)}</div>
+    </div>`;
+}
+
+function renderRows() {
+  const repo = $("f-repo").value, out = $("f-out").value, q = $("f-q").value.toLowerCase();
+  const pick = (i) => {
+    const g = (i.faultline_llm ?? i.faultline) === 1, v = (i.vector_llm ?? i.vector) === 1;
+    if (repo && i.repo !== repo) return false;
+    if (q && !(i.id.toLowerCase().includes(q) || i.title.toLowerCase().includes(q))) return false;
+    return !out || (out === "gw" && g && !v) || (out === "vw" && v && !g) || (out === "both" && g && v) || (out === "none" && !g && !v);
+  };
+  const shown = issues.filter(pick);
+  $("rows").innerHTML = shown.map((i) => `<button class="row" data-id="${esc(i.id)}"><div class="id">${esc(i.id)}</div>
+    <div class="t">${esc(i.title)}</div><div>${badge("faultline", i.faultline)}${badge("vector", i.vector)}${i.faultline_llm !== undefined ? badge("faultline+LLM", i.faultline_llm) + badge("vector+LLM", i.vector_llm) : ""}</div></button>`).join("")
+    || '<p class="note" style="padding:12px">No issue matches.</p>';
+  document.querySelectorAll(".row").forEach((r) => r.addEventListener("click", () => openIssue(r.dataset.id)));
+}
+
+async function loadBench() {
+  try {
+    const s = await (await fetch("data/summary.json")).json();
+    $("cards").innerHTML = s.cards.map((c) => `<div class="card"><div class="k">${esc(c.k)}</div><div class="v">${esc(c.v)}</div><div class="s">${esc(c.s)}</div></div>`).join("");
+    issues = await (await fetch("data/issues.json")).json();
+    [...new Set(issues.map((i) => i.repo))].sort().forEach((r) => $("f-repo").insertAdjacentHTML("beforeend", `<option>${esc(r)}</option>`));
+    renderRows();
+    ["f-repo", "f-out", "f-q"].forEach((id) => $(id).addEventListener("input", renderRows));
+    if (issues.length) openIssue(issues[0].id);
+  } catch (e) {
+    $("detail").innerHTML = '<p class="note">No benchmark data here yet. Run <code>make eval</code> and <code>make site</code>.</p>';
+  }
+}
+
+let repoData = null;
+async function loadLive() {
+  try {
+    repoData = await (await fetch("/api/repos")).json();
+  } catch (e) {
+    $("live-note").textContent = "The live tab needs the local app: run `make demo` and open http://localhost:8000. This page is a static copy of the benchmark run.";
+    $("l-go").disabled = true;
+    return;
+  }
+  $("l-repo").innerHTML = Object.keys(repoData).sort().map((r) => `<option>${esc(r)}</option>`).join("");
+  const fill = () => {
+    const commits = repoData[$("l-repo").value].commits;
+    $("l-commit").innerHTML = commits.map((c, i) => `<option value="${c}" ${i === commits.length - 1 ? "selected" : ""}>snapshot ${i + 1} of ${commits.length}: ${c.slice(0, 12)}</option>`).join("");
+  };
+  $("l-repo").addEventListener("change", fill);
+  fill();
+  $("l-go").addEventListener("click", async () => {
+    $("l-go").disabled = true;
+    $("l-out").innerHTML = '<p class="note">Seeking and walking the graph…</p>';
+    try {
+      const res = await fetch("/api/locate", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({repo: $("l-repo").value, commit: $("l-commit").value, text: $("l-text").value})});
+      const d = await res.json();
+      if (!res.ok) throw new Error(d.error);
+      $("l-out").innerHTML = `<p class="meta">${d.queries} HydraDB queries in ${d.seconds}s, as of <code>${esc(d.commit.slice(0, 12))}</code> (snapshot ${d.snapshot + 1} of ${d.snapshots})${d.semantic ? ", fused with semantic seeds" : ", graph only (no embeddings on disk for this repository)"}. No LLM call.</p>` + fileCards(d.files, []);
+    } catch (e) {
+      $("l-out").innerHTML = `<p class="note">Could not answer: ${esc(e.message)}</p>`;
+    }
+    $("l-go").disabled = false;
+  });
+}
+
+for (const [tab, sec] of [["tab-bench", "bench"], ["tab-live", "live"]]) {
+  $(tab).addEventListener("click", () => {
+    for (const [t, s] of [["tab-bench", "bench"], ["tab-live", "live"]]) { $(t).setAttribute("aria-selected", t === tab); $(s).hidden = s !== sec; }
+  });
+}
+loadBench(); loadLive();
+</script>
+</body>
+</html>

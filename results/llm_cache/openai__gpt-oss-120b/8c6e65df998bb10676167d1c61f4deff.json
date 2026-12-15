@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/utils/decorators.py\"],\n  \"why\": \"method_decorator creates a wrapper using partial which loses function attributes; fixing it here will preserve __name__ and other metadata.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3641, "tokens_out": 78, "seconds": 1.5361206531524658, "cost": 0.0012569099999999998}

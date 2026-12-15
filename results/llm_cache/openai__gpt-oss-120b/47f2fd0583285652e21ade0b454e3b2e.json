@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sympy/printing/pretty/pretty.py\"], \"why\": \"The misalignment occurs in the pretty printer's _print_Sum implementation, which controls how Sum is displayed.\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4373, "tokens_out": 74, "seconds": 1.306792974472046, "cost": 0.0014956300000000002}

@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sphinx/ext/napoleon/docstring.py\"],\"why\":\"The bug is in _parse_other_parameters_section which should mirror _parse_parameters_section behavior when napoleon_use_param is True.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3536, "tokens_out": 85, "seconds": 1.4609813690185547, "cost": 0.00063172}

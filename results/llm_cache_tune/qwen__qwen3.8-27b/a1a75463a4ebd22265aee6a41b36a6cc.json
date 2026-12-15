@@ -1,0 +1,1 @@
+{"text": "```json\n{\"files\": [\"src/sqlfluff/rules/L060.py\"], \"why\": \"The bug report specifically requests changing the error message for rule L060 to be more specific, and the code for Rule_L060 is located in src/sqlfluff/rules/L060.py.\"}\n```", "model": "qwen/qwen3.8-27b", "tokens_in": 4333, "tokens_out": 69, "seconds": 1.2757019996643066, "cost": 0.0037424}

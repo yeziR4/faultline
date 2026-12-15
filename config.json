@@ -1,0 +1,26 @@
+{
+ "max_terms": 220,
+ "max_seeds": 60,
+ "idf_base": 300,
+ "exact": 1.0,
+ "word": 0.35,
+ "doc": 0.212,
+ "file_suffix": 1.2,
+ "file_path": 2.55,
+ "file_stem": 1.44,
+ "file_word": 0.257,
+ "method_factor": 0.289,
+ "walk_scale": 1.53,
+ "size_penalty": 0.0,
+ "as_of": true,
+ "walk": {
+  "CALLS|out": 0.25,
+  "CALLS|in": 0.25,
+  "CONSTRUCTS|out": 0.25,
+  "CONSTRUCTS|in": 0.15,
+  "EXTENDS|out": 0.35,
+  "EXTENDS|in": 0.2,
+  "IMPORTS|out": 0.1,
+  "IMPORTS|in": 0.1
+ }
+}

@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"astropy/io/fits/fitsrec.py\"], \"why\": \"The replace call on a chararray is not in\u2011place, so the intended exponent conversion never occurs\"}", "model": "openai/gpt-oss-120b", "tokens_in": 3618, "tokens_out": 96, "seconds": 1.2263340950012207, "cost": 0.0012621000000000002}

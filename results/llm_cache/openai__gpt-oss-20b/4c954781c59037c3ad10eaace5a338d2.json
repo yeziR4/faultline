@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/db/migrations/autodetector.py\",\"django/db/migrations/operations/models.py\"],\"why\":\"These files generate and handle index_together to indexes migration operations, where deprecation warnings should be suppressed.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3391, "tokens_out": 122, "seconds": 1.165349006652832, "cost": 0.00062039}

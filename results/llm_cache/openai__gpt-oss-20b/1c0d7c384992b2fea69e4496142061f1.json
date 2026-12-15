@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/matrices/common.py\"],\"why\":\"MatrixShaping.col_insert is where the bug occurs\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4943, "tokens_out": 57, "seconds": 1.138822078704834, "cost": 0.00086083}

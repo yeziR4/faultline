@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"src/flask/cli.py\"],\"why\":\"The Flask CLI command that displays routes is defined in the CLI module, which needs to be updated to include subdomain information.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3529, "tokens_out": 94, "seconds": 1.1675889492034912, "cost": 0.0006337700000000001}

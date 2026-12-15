@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/printing/mathematica.py\"],\"why\":\"The bug concerns Mathematica code printing of Derivative and Float, which is handled in MCodePrinter defined in sympy/printing/mathematica.py\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3694, "tokens_out": 70, "seconds": 1.2134826183319092, "cost": 0.0006531800000000001}

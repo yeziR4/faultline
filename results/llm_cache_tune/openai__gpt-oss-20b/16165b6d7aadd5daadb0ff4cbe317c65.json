@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"astroid/nodes/scoped_nodes.py\"],\"why\":\"Add missing end_lineno and end_col_offset attributes to the Module class so that all nodes expose these properties.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3979, "tokens_out": 134, "seconds": 1.7077994346618652, "cost": 0.0007246700000000001}

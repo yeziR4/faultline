@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"django/core/management/__init__.py\"],\n    \"why\": \"The parser is instantiated there without prog, causing the bug\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3768, "tokens_out": 96, "seconds": 1.4157872200012207, "cost": 0.0013116000000000002}

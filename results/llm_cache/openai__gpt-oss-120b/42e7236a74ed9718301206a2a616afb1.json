@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"django/utils/autoreload.py\"],\n    \"why\": \"The autoreloader handles file change detection and restart logic, which fails when BASE_DIR is added to TEMPLATES DIRS\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3290, "tokens_out": 218, "seconds": 1.8148682117462158, "cost": 0.00124048}

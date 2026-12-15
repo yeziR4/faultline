@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/printing/pretty/pretty.py\"],\n    \"why\": \"The bug occurs in the _print_MatAdd method which incorrectly sympifies string arguments, causing the error\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3802, "tokens_out": 110, "seconds": 1.1986136436462402, "cost": 0.0013327599999999999}

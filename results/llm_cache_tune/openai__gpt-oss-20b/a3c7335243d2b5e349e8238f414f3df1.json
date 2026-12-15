@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"astroid/raw_building.py\"],\"why\":\"object_build calls hasattr on a deleted C/C++ object (QtWidgets.qApp) causing a RuntimeError.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4658, "tokens_out": 430, "seconds": 2.0662903785705566, "cost": 0.00094666}

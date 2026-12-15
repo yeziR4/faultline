@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"astropy/io/ascii/qdp.py\"], \"why\": \"QDP parser in qdp.py checks command case and raises error for lower\u2011case commands\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4589, "tokens_out": 77, "seconds": 1.1553127765655518, "cost": 0.0015690400000000003}

@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"django/core/management/__init__.py\"],\n    \"why\": \"The parser is created in ManagementUtility.execute() without prog, causing wrong %(prog)s; fixing requires adding prog=self.prog_name here.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3450, "tokens_out": 104, "seconds": 1.540853500366211, "cost": 0.00121234}

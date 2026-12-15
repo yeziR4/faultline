@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/utils/http.py\"],\n  \"why\": \"parse_http_date contains the two\u2011digit year handling that needs to be updated per RFC 7231\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3773, "tokens_out": 67, "seconds": 1.4422807693481445, "cost": 0.0012926600000000002}

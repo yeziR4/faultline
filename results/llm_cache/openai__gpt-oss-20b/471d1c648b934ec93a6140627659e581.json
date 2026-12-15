@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"src/_pytest/python.py\",\"src/_pytest/fixtures.py\"],\"why\":\"Add fixture scope display to the --fixtures output\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3726, "tokens_out": 73, "seconds": 1.2543535232543945, "cost": 0.0006597}

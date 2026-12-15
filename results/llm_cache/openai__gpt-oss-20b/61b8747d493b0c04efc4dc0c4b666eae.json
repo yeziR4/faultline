@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"seaborn/_core/scales.py\"],\"why\":\"ContinuousBase._setup incorrectly handles boolean data by treating it as continuous, causing subtraction errors; the fix should detect boolean dtype and use a categorical scale instead.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4227, "tokens_out": 111, "seconds": 1.30721116065979, "cost": 0.0007585500000000001}

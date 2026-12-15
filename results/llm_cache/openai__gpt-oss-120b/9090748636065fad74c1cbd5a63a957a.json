@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"src/_pytest/assertion/util.py\"],\n  \"why\": \"The diff formatting for byte strings is generated in util.py, where _diff_text and escape_for_readable_diff handle byte-to-text conversion causing the confusing ordinal output.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3904, "tokens_out": 180, "seconds": 1.6986839771270752, "cost": 0.00141612}

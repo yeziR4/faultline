@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"src/sqlfluff/core/templaters/slicers/tracer.py\"],\"why\":\"Tracer incorrectly sets templated_slice lengths, causing mismatched slice lengths.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4547, "tokens_out": 303, "seconds": 1.6918773651123047, "cost": 0.0008820700000000001}

@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/printing/latex.py\"],\"why\":\"The double underscore comes from the LaTeX printer handling of Sum indices; editing the Sum printer in latex.py will fix the rendering.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3764, "tokens_out": 329, "seconds": 1.6325528621673584, "cost": 0.0007583199999999999}

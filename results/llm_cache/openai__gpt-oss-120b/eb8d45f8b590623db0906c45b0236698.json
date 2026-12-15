@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/utils/html.py\"],\n  \"why\": \"json_script is defined here and hard\u2011codes DjangoJSONEncoder; adding an encoder parameter requires editing this file\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3266, "tokens_out": 88, "seconds": 1.062800645828247, "cost": 0.00114026}

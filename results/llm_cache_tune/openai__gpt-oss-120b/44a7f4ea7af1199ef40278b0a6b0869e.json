@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"astroid/nodes/node_classes.py\"], \"why\": \"Fix Dict.getitem to infer unpacked dict values before calling getitem, preventing AttributeError on Name nodes\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4118, "tokens_out": 255, "seconds": 1.5893161296844482, "cost": 0.00153999}

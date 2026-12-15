@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"astropy/io/ascii/qdp.py\"],\n  \"why\": \"The command regex _command_re only matches uppercase 'READ', causing lower\u2011case commands to be unrecognized\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4318, "tokens_out": 154, "seconds": 1.5361881256103516, "cost": 0.00153428}

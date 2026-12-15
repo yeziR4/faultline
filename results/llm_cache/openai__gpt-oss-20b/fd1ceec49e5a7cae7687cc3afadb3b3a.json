@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/printing/latex.py\"],\"why\":\"The LaTeX printer handles Indexed objects here, where the double subscript bug originates.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4012, "tokens_out": 79, "seconds": 1.0738844871520996, "cost": 0.00071048}

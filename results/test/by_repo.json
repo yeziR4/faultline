@@ -1,0 +1,74 @@
+{
+ "astropy/astropy": {
+  "n": 6,
+  "faultline": 0.8333333333333334,
+  "graph": 0.6666666666666666,
+  "vector": 0.5
+ },
+ "django/django": {
+  "n": 114,
+  "faultline": 0.5614035087719298,
+  "graph": 0.49122807017543857,
+  "vector": 0.39473684210526316
+ },
+ "matplotlib/matplotlib": {
+  "n": 23,
+  "faultline": 0.4782608695652174,
+  "graph": 0.34782608695652173,
+  "vector": 0.30434782608695654
+ },
+ "mwaskom/seaborn": {
+  "n": 4,
+  "faultline": 0.5,
+  "graph": 0.25,
+  "vector": 0.5
+ },
+ "pallets/flask": {
+  "n": 3,
+  "faultline": 0.6666666666666666,
+  "graph": 0.6666666666666666,
+  "vector": 0.6666666666666666
+ },
+ "psf/requests": {
+  "n": 6,
+  "faultline": 0.16666666666666666,
+  "graph": 0.5,
+  "vector": 0.16666666666666666
+ },
+ "pydata/xarray": {
+  "n": 5,
+  "faultline": 0.4,
+  "graph": 0.6,
+  "vector": 0.0
+ },
+ "pylint-dev/pylint": {
+  "n": 6,
+  "faultline": 0.3333333333333333,
+  "graph": 0.3333333333333333,
+  "vector": 0.16666666666666666
+ },
+ "pytest-dev/pytest": {
+  "n": 17,
+  "faultline": 0.4117647058823529,
+  "graph": 0.4117647058823529,
+  "vector": 0.23529411764705882
+ },
+ "scikit-learn/scikit-learn": {
+  "n": 23,
+  "faultline": 0.6956521739130435,
+  "graph": 0.5217391304347826,
+  "vector": 0.6086956521739131
+ },
+ "sphinx-doc/sphinx": {
+  "n": 16,
+  "faultline": 0.4375,
+  "graph": 0.4375,
+  "vector": 0.3125
+ },
+ "sympy/sympy": {
+  "n": 77,
+  "faultline": 0.4935064935064935,
+  "graph": 0.4805194805194805,
+  "vector": 0.44155844155844154
+ }
+}

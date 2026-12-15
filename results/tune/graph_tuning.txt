@@ -1,0 +1,6 @@
+config.json                  all    n=225 @1= 30.7 @3= 47.6 @5= 56.4 @10= 68.9 mrr=0.682
+config.json                  single n=124 @1= 55.6 @3= 73.4 @5= 79.0 @10= 87.9 mrr=0.657
+config.json, no walk         all    n=225 @1= 29.8 @3= 46.7 @5= 53.8 @10= 61.8 mrr=0.671
+config.json, no walk         single n=124 @1= 54.0 @3= 71.8 @5= 77.4 @10= 83.1 mrr=0.647
+gold file reachable among fetched rows: 208 of 225
+avg hits 665.0533333333333 avg walked 226.21777777777777

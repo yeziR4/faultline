@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\n    \"django/core/exceptions.py\"\n  ],\n  \"why\": \"The bug report requests adding an __eq__ method to the ValidationError class, which is defined in django/core/exceptions.py.\"\n}", "model": "qwen/qwen3.8-27b", "tokens_in": 3264, "tokens_out": 53, "seconds": 1.267646312713623, "cost": 0.0028232}

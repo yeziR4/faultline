@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\n    \"django/contrib/auth/forms.py\"\n  ],\n  \"why\": \"The ReadOnlyPasswordHashWidget needs to override id_for_label to return None to prevent the label from having a 'for' attribute pointing to a non-existent input element.\"\n}", "model": "qwen/qwen3.8-27b", "tokens_in": 3224, "tokens_out": 62, "seconds": 1.377962589263916, "cost": 0.0028272}

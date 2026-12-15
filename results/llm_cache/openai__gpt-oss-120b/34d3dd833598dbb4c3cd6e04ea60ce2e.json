@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sympy/physics/quantum/tensorproduct.py\"], \"why\": \"The bug is in TensorProduct._eval_expand_tensorproduct, which needs to split commutative factors before recursion\"}", "model": "openai/gpt-oss-120b", "tokens_in": 3974, "tokens_out": 89, "seconds": 1.223954200744629, "cost": 0.00137461}

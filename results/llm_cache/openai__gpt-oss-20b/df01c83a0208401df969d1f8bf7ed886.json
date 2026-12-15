@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/assumptions/refine.py\"],\"why\":\"refine() needs to handle arg(a) under positive assumption\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4645, "tokens_out": 119, "seconds": 1.5564148426055908, "cost": 0.0008324900000000001}

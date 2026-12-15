@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"src/_pytest/assertion/rewrite.py\"],\n  \"why\": \"The assertion rewrite logic that handles expression unrolling for better failure messages resides in this file\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3910, "tokens_out": 300, "seconds": 1.9311354160308838, "cost": 0.0015033}

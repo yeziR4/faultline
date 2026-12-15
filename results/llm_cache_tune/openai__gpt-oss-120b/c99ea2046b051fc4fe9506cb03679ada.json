@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"astroid/nodes/node_classes.py\"],\n  \"why\": \"Dict.getitem incorrectly calls getitem on a Name node, causing AttributeError instead of AstroidIndexError\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4118, "tokens_out": 119, "seconds": 1.8951892852783203, "cost": 0.00144343}

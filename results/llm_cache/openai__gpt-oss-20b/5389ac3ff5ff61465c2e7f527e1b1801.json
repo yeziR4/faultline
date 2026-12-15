@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"src/_pytest/junitxml.py\"],\"why\":\"The missing hostname and timestamp attributes are added when constructing the testsuite XML node in pytest_sessionfinish.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3574, "tokens_out": 76, "seconds": 1.9633800983428955, "cost": 0.0006349400000000001}

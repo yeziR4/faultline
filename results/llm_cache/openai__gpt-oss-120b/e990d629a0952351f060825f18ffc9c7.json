@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"django/db/models/fields/__init__.py\"],\n    \"why\": \"FilePathField's __init__ stores the path argument directly, so allowing a callable requires changes in this file.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3016, "tokens_out": 149, "seconds": 1.6116306781768799, "cost": 0.0011010700000000002}

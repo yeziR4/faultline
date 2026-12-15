@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"src/_pytest/junitxml.py\"],\"why\":\"timestamp and hostname are added when writing the testsuite element in junitxml.py\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4163, "tokens_out": 59, "seconds": 1.069087266921997, "cost": 0.00072895}

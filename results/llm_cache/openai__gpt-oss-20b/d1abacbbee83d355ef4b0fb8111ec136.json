@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/core/management/templates.py\"],\"why\":\"The bug occurs in TemplateCommand.validate_name where basename is called on a path that may have a trailing slash; removing the slash before basename fixes the issue.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3522, "tokens_out": 66, "seconds": 1.098679780960083, "cost": 0.0006225}

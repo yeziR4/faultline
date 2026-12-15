@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"astropy/io/fits/fitsrec.py\"],\n  \"why\": \"The reported bug concerns the replace call in fitsrec.py, which likely doesn't modify the chararray in place.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4166, "tokens_out": 101, "seconds": 1.191681146621704, "cost": 0.00144649}

@@ -1,0 +1,14 @@
+.venv/
+.hydradb/
+repos/
+cache/
+scratch/*
+!scratch/guard_check.py
+!scratch/selfgraph_repro.py
+snap/
+__pycache__/
+*.log
+probe_*.py
+upstream/
+!scratch/tune_answer.py
+docs/*_DRAFT.md

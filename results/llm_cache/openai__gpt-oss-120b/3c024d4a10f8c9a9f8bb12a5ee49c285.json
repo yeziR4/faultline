@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/template/backends/base.py\"],\n  \"why\": \"Adding BASE_DIR (a Path) to TEMPLATES[0]['DIRS'] breaks template engine initialization, preventing the autoreloader from detecting changes\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3568, "tokens_out": 210, "seconds": 1.8863508701324463, "cost": 0.00132654}

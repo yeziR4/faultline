@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"astroid/brain/brain_builtin_inference.py\"],\n  \"why\": \"The str.format inference logic lives in _infer_str_format_call, which currently doesn't compute the formatted string, causing an empty result.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3886, "tokens_out": 346, "seconds": 1.8012285232543945, "cost": 0.0015280400000000003}

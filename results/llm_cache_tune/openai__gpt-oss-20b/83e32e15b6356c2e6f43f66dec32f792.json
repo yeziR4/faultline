@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"astroid/brain/brain_builtin_inference.py\"],\"why\":\"Add a guard in _infer_str_format_call to return Uninferable when the format template is None or not a string, preventing the TypeError.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4309, "tokens_out": 256, "seconds": 1.504244327545166, "cost": 0.0008246900000000001}

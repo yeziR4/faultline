@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/polys/polyoptions.py\"],\n    \"why\": \"Domain option preprocessing in polyoptions.py raises an error for valid domain strings like 'RR[y,z]'\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3969, "tokens_out": 123, "seconds": 1.4033863544464111, "cost": 0.0013970999999999999}

@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/concrete/summations.py\"],\n    \"why\": \"Sum pretty printing is defined in the summations module, so fixing alignment issues will involve editing this file\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4433, "tokens_out": 189, "seconds": 1.8351774215698242, "cost": 0.00159708}

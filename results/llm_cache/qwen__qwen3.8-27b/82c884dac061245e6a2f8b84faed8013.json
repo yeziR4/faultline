@@ -1,0 +1,1 @@
+{"text": "```json\n{\"files\": [\"django/db/models/query_utils.py\"], \"why\": \"The Q class in query_utils.py needs to handle non-Q operands in _combine or define __rand__/__ror__ to support commutative operations with Exists.\"}\n```", "model": "qwen/qwen3.8-27b", "tokens_in": 3668, "tokens_out": 55, "seconds": 1.1998851299285889, "cost": 0.0031544}
