@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/utils/autoreload.py\"],\"why\":\"The bug originates from pathlib.Path.resolve being called on module file paths in iter_modules_and_files, which can produce a ValueError with an embedded null byte.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4528, "tokens_out": 101, "seconds": 1.3361518383026123, "cost": 0.0008061200000000001}

@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/core/mod.py\"],\n    \"why\": \"Mod.eval lacks a check for non\u2011integer base, causing x**2 % x to be non\u2011zero for non\u2011integer x\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4211, "tokens_out": 69, "seconds": 2.0161705017089844, "cost": 0.00143862}

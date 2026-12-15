@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sklearn/pipeline.py\"], \"why\": \"Pipeline class lacks __len__ implementation causing len(pipe) to fail\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4022, "tokens_out": 58, "seconds": 22.132889986038208, "cost": 0.00136844}

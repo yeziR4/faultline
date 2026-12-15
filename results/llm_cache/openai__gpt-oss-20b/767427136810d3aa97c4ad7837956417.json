@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"django/db/backends/base/creation.py\"],\"why\":\"The bug occurs in BaseDatabaseCreation.deserialize_db_from_string where objects are saved without a transaction, causing integrity errors.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4026, "tokens_out": 62, "seconds": 21.977293014526367, "cost": 0.0007067400000000001}

@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sympy/core/mod.py\"], \"why\": \"Mod's doit function lacks a check for non\u2011integer base, causing Mod(x**2, x) to return 0 incorrectly for non\u2011integer x\"}", "model": "openai/gpt-oss-120b", "tokens_in": 3740, "tokens_out": 94, "seconds": 1.251915454864502, "cost": 0.00130094}

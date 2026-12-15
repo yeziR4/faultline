@@ -23,14 +23,14 @@ SWE-bench Lite, official test split. The question is the issue text; the answer 
 
 Faultline puts the right file first +13.0 points more often than vector RAG (95% bootstrap interval +8.0 to +18.0, paired over 300 questions).
 
-**With the same LLM reading each system's context (90 of 300 questions; see the notes for why not all)**
+**With the same LLM reading each system's context (97 of 300 questions; see the notes for why not all)**
 
 | System | Right file named first | In top 3 | Same, counting only files the context showed | LLM cost per question | LLM seconds per question | Retrieval seconds per question |
 |---|---|---|---|---|---|---|
-| **Faultline** (code graph in HydraDB + semantic seeds) | 78.9% | 85.6% | 78.9% first, 85.6% top 3 | $0.0021 | 1.44 | 1.67 |
-| Vector RAG baseline (all-MiniLM-L6-v2) | 70.0% | 77.8% | 63.3% first, 71.1% top 3 | $0.0020 | 1.54 | 0.20 |
+| **Faultline** (code graph in HydraDB + semantic seeds) | 80.4% | 86.6% | 80.4% first, 86.6% top 3 | $0.0021 | 1.87 | 1.66 |
+| Vector RAG baseline (all-MiniLM-L6-v2) | 72.2% | 79.4% | 66.0% first, 73.2% top 3 | $0.0019 | 1.60 | 0.20 |
 
-Right file named first, Faultline minus vector RAG: +8.9 points as run (95% interval +1.1 to +17.8); +15.6 points counting only files the context showed (+7.8 to +24.4). The vector baseline's first pick was a file its context never showed on 6.7% of questions (Faultline: 0.0%): these projects are public and the models can name files from memory.
+Right file named first, Faultline minus vector RAG: +8.2 points as run (95% interval +1.0 to +15.5); +14.4 points counting only files the context showed (+6.2 to +22.7). The vector baseline's first pick was a file its context never showed on 6.2% of questions (Faultline: 0.0%): these projects are public and the models can name files from memory.
 
 **For scale.** [LocAgent](https://arxiv.org/abs/2503.09089) (Table 4) reports file-level accuracy on 274 of these 300 questions: retrieval without an LLM puts the right file first 38.7% of the time with BM25 and 43.4% to 52.6% with code embedding models (E5, Jina-Code, CodeSage, CodeRankEmbed); LLM agents reach 57.3% to 77.7% at tens of cents per question. Those numbers are on a slightly different subset, so they are context and not a head-to-head.
 <!-- RESULTS:END -->

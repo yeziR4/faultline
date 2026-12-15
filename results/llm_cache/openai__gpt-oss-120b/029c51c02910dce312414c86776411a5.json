@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/utils/autoreload.py\", \"django/core/management/__init__.py\"],\n  \"why\": \"StatReloader determines which files to watch and manage.py isn\u2019t being included, causing the autoreload failure\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3660, "tokens_out": 105, "seconds": 1.568302869796753, "cost": 0.0012823499999999998}

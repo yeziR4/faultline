@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\n    \"django/db/models/sql/query.py\"\n  ],\n  \"why\": \"The bug report explicitly identifies line 745 in django/db/models/sql/query.py as the source of the error and suggests a fix involving `concrete_model`.\"\n}", "model": "qwen/qwen3.8-27b", "tokens_in": 3794, "tokens_out": 63, "seconds": 1.21818208694458, "cost": 0.0032872}

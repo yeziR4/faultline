@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\n    \"src/flask/config.py\"\n  ],\n  \"why\": \"The bug report requests adding a file mode parameter to `flask.Config.from_file()`, which is defined in `src/flask/config.py`.\"\n}", "model": "qwen/qwen3.8-27b", "tokens_in": 3628, "tokens_out": 58, "seconds": 8.840620994567871, "cost": 0.0031344000000000003}
