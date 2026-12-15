@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sklearn/svm/base.py\"],\"why\":\"The ZeroDivisionError originates from the division by n_class in _sparse_fit when support_vectors_ is empty, which is defined in sklearn/svm/base.py\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4037, "tokens_out": 214, "seconds": 2.2991697788238525, "cost": 0.00076333}

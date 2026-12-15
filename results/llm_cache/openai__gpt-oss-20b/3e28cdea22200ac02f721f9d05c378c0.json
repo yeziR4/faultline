@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/physics/vector/point.py\"],\"why\":\"The error arises because Point.vel() checks for a defined velocity in the requested frame; the bug is in point.py where velocities are not automatically computed from position expressions.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4008, "tokens_out": 86, "seconds": 1.3853731155395508, "cost": 0.00071232}

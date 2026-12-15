@@ -1,0 +1,1 @@
+{"text": "```json\n{\"files\": [\"xarray/core/dataarray.py\"], \"why\": \"The bug occurs in DataArray.to_unstacked_dataset when handling single-dimension variables, specifically in the logic that constructs the unstacked dataset from the stacked array.\"}\n```", "model": "qwen/qwen3.8-27b", "tokens_in": 4458, "tokens_out": 56, "seconds": 1.3332791328430176, "cost": 0.0037904}

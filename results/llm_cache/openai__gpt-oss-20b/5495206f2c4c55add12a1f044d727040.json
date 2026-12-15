@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/polys/intpoly.py\"],\"why\":\"decompose() is defined in intpoly.py and returns list(poly_dict.values())\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3779, "tokens_out": 66, "seconds": 1.1332712173461914, "cost": 0.0006661900000000001}

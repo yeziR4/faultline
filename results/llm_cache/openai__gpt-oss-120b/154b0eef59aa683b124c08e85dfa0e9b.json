@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"django/db/models/base.py\"],\n    \"why\": \"get_FOO_display is implemented in Model (django/db/models/base.py), which handles field choices and needs fixing for inherited choices\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3742, "tokens_out": 139, "seconds": 1.3887405395507812, "cost": 0.0013335500000000002}

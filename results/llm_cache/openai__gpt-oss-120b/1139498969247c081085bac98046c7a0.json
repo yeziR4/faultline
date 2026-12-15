@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"sphinx/ext/autodoc/__init__.py\"],\n  \"why\": \"The handling of :inherited-members: and the is_filtered_inherited_member function are defined here, and need to be updated to accept multiple classes.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3274, "tokens_out": 95, "seconds": 1.5858829021453857, "cost": 0.00114787}

@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sklearn/linear_model/logistic.py\"], \"why\": \"IndexError occurs in averaging coefficients when refit=False due to incorrect indexing of coefs_paths array\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4144, "tokens_out": 68, "seconds": 1.4103715419769287, "cost": 0.0014158}

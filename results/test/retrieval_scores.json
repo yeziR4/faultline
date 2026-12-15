@@ -42,7 +42,7 @@
   "acc@10": 0.77,
   "mrr": 0.5535415017341643,
   "n": 300,
-  "seconds_per_question": 8.31339012145996
+  "seconds_per_question": 3.439995989004771
  },
  "faultline_minus_vector_acc@1": {
   "diff": 0.13,

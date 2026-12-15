@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/combinatorics/permutations.py\"],\"why\":\"The constructor logic that rejects non\u2011disjoint cycles is in the __new__ method of Permutation, which is the most relevant file for this bug.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4095, "tokens_out": 92, "seconds": 3.1757149696350098, "cost": 0.0007292700000000001}

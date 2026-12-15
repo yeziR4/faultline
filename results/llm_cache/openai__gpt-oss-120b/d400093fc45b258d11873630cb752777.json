@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"sphinx/ext/autodoc/__init__.py\"],\n  \"why\": \"It contains the inherited_members_option and the logic that filters inherited members for autodoc, which needs to be extended to accept multiple classes\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3768, "tokens_out": 115, "seconds": 1.3064465522766113, "cost": 0.0013250900000000001}

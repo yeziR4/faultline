@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sklearn/svm/base.py\"],\"why\":\"_sparse_fit in BaseLibSVM contains the division that fails when support_vectors_ is empty\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4303, "tokens_out": 55, "seconds": 1.4502809047698975, "cost": 0.00075131}

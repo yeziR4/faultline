@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"django/contrib/sessions/backends/base.py\"], \"why\": \"SessionBase.decode fails on malformed session data causing crashes; fixing handling of BadSignature/Incorrect padding in this file will prevent the error\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4570, "tokens_out": 115, "seconds": 1.488389492034912, "cost": 0.0015897500000000002}

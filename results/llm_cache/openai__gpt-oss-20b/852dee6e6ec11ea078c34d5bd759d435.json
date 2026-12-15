@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/integrals/intpoly.py\"],\"why\":\"decompose() in intpoly.py returns unordered list when separate=True\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4301, "tokens_out": 107, "seconds": 1.6598854064941406, "cost": 0.0007696900000000001}

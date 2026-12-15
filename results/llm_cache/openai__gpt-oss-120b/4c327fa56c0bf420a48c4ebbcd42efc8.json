@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"src/_pytest/nodes.py\"],\n  \"why\": \"add_marker implementation is responsible for dynamically adding xfail markers, which changed behavior in pytest 6\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4426, "tokens_out": 152, "seconds": 1.8628895282745361, "cost": 0.0015685000000000002}

@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/physics/vector/point.py\"],\"why\":\"Point.vel should compute velocity via partial_velocity if not explicitly set\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4312, "tokens_out": 62, "seconds": 1.334021806716919, "cost": 0.0007553600000000002}

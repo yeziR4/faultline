@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sklearn/linear_model/logistic.py\"], \"why\": \"IndexError occurs in LogisticRegressionCV.fit when refit=False, pointing to incorrect indexing of coefs_paths in logistic.py\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4473, "tokens_out": 67, "seconds": 1.4714198112487793, "cost": 0.00152366}

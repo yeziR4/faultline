@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/printing/latex.py\",\"sympy/physics/vector/printing.py\"],\"why\":\"latex printer needs updated inverse trig table to support full names for acsc and asec\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4250, "tokens_out": 80, "seconds": 1.3499574661254883, "cost": 0.0007513}

@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/polys/monomials.py\"],\n    \"why\": \"The bug concerns the itermonomials function's handling of the min_degrees argument, which is defined in monomials.py\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4573, "tokens_out": 108, "seconds": 1.497727394104004, "cost": 0.0015857700000000002}

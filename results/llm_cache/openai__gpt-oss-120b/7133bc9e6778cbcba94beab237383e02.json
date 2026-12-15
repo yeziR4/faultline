@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/contrib/admin/templatetags/admin_modify.py\"],\n  \"why\": \"The permission check for the 'show_save_as_new' tag is implemented in this file and needs the additional has_add_permission condition.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3500, "tokens_out": 132, "seconds": 1.8565683364868164, "cost": 0.00124872}

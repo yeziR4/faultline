@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/physics/vector/printing.py\"],\"why\":\"The pretty printing of vectors is handled in the vector printing module; adjusting its printer logic will fix the display and baseline issues.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3594, "tokens_out": 249, "seconds": 1.7519559860229492, "cost": 0.00070062}

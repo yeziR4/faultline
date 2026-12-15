@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/polys/monomials.py\"],\n    \"why\": \"The itermonomials generator incorrectly filters monomials using max exponent instead of total degree, causing missing terms when min_degrees is set\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 4314, "tokens_out": 135, "seconds": 1.631659984588623, "cost": 0.00151947}

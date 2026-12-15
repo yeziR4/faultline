@@ -19,18 +19,18 @@ SWE-bench Lite, official test split. The question is the issue text; the answer 
 | Vector RAG baseline (all-MiniLM-L6-v2) | 39.3% | 66.0% | 75.7% | 81.7% | 0.16 |
 | Ablation: graph only, no semantic seeds | 47.3% | 68.3% | 75.7% | 82.3% | 1.51 |
 | Ablation: graph only, name matches without the one-hop walk | 47.7% | 66.3% | 72.3% | 82.0% | 1.51 |
-| Ablation: graph only, read at the newest commit, not the issue's | 42.7% | 63.7% | 70.3% | 77.0% | 8.31 |
+| Ablation: graph only, read at the newest commit, not the issue's | 42.7% | 63.7% | 70.3% | 77.0% | 3.44 |
 
 Faultline puts the right file first +13.0 points more often than vector RAG (95% bootstrap interval +8.0 to +18.0, paired over 300 questions).
 
-**With the same LLM reading each system's context (54 of 300 questions; see the notes for why not all)**
+**With the same LLM reading each system's context (90 of 300 questions; see the notes for why not all)**
 
 | System | Right file named first | In top 3 | Same, counting only files the context showed | LLM cost per question | LLM seconds per question | Retrieval seconds per question |
 |---|---|---|---|---|---|---|
-| **Faultline** (code graph in HydraDB + semantic seeds) | 81.5% | 87.0% | 81.5% first, 87.0% top 3 | $0.0022 | 1.41 | 1.67 |
-| Vector RAG baseline (all-MiniLM-L6-v2) | 70.4% | 74.1% | 63.0% first, 66.7% top 3 | $0.0020 | 1.52 | 0.22 |
+| **Faultline** (code graph in HydraDB + semantic seeds) | 78.9% | 85.6% | 78.9% first, 85.6% top 3 | $0.0021 | 1.44 | 1.67 |
+| Vector RAG baseline (all-MiniLM-L6-v2) | 70.0% | 77.8% | 63.3% first, 71.1% top 3 | $0.0020 | 1.54 | 0.20 |
 
-Right file named first, Faultline minus vector RAG: +11.1 points as run (95% interval +1.9 to +22.2); +18.5 points counting only files the context showed (+9.3 to +29.6). The vector baseline's first pick was a file its context never showed on 7.4% of questions (Faultline: 0.0%): these projects are public and the models can name files from memory.
+Right file named first, Faultline minus vector RAG: +8.9 points as run (95% interval +1.1 to +17.8); +15.6 points counting only files the context showed (+7.8 to +24.4). The vector baseline's first pick was a file its context never showed on 6.7% of questions (Faultline: 0.0%): these projects are public and the models can name files from memory.
 
 **For scale.** [LocAgent](https://arxiv.org/abs/2503.09089) (Table 4) reports file-level accuracy on 274 of these 300 questions: retrieval without an LLM puts the right file first 38.7% of the time with BM25 and 43.4% to 52.6% with code embedding models (E5, Jina-Code, CodeSage, CodeRankEmbed); LLM agents reach 57.3% to 77.7% at tens of cents per question. Those numbers are on a slightly different subset, so they are context and not a head-to-head.
 <!-- RESULTS:END -->

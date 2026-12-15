@@ -1,0 +1,1 @@
+{"text": "{\"files\": [\"sympy/functions/elementary/hyperbolic.py\"], \"why\": \"cosh.is_zero recursion likely originates from its _eval_is_zero implementation in hyperbolic.py\"}", "model": "openai/gpt-oss-120b", "tokens_in": 4036, "tokens_out": 126, "seconds": 2.0830867290496826, "cost": 0.00142134}

@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/core/basic.py\"],\"why\":\"atoms() is defined in Basic and should be updated to filter by .args instead of is_Atom\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3451, "tokens_out": 61, "seconds": 1.0659031867980957, "cost": 0.0006086300000000001}

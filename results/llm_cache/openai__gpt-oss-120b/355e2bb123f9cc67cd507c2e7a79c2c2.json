@@ -1,0 +1,1 @@
+{"text": "{\n  \"files\": [\"django/db/models/sql/query.py\"],\n  \"why\": \"The logic for combining defer() and only() resides in this file and needs fixing to correctly clear deferred fields when chained.\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3101, "tokens_out": 135, "seconds": 1.3850860595703125, "cost": 0.00111918}

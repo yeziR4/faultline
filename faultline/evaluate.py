@@ -99,7 +99,15 @@ async def run_graph(split: str, limit: int | None, refresh: bool, as_of: bool) -
                     k = await db.snapshot(r["repo"], r["base_commit"])
                 else:
                     k = newest.setdefault(r["repo"], len(state[r["repo"]]["commits"]) - 1)
-                raw = await fetch(db, r["repo"], k, r["problem_statement"], cfg)
+                for attempt in range(3):  # a read that hits HydraDB's 30 s limit on a busy machine is asked again
+                    try:
+                        t = time.time()
+                        q0, s0 = db.queries, db.seconds
+                        raw = await fetch(db, r["repo"], k, r["problem_statement"], cfg)
+                        break
+                    except Exception as exc:
+                        if attempt == 2 or "timeout" not in str(exc).lower():
+                            raise
                 raw["k"] = k
                 raw["queries"], raw["db_seconds"], raw["seconds"] = db.queries - q0, db.seconds - s0, time.time() - t
                 with gzip.open(path + ".tmp", "wb", compresslevel=3) as f:

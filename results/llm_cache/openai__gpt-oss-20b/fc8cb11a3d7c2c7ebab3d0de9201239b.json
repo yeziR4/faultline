@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/printing/latex.py\",\"sympy/physics/vector/printing.py\"],\"why\":\"The inverse trig table is defined in both files; updating it fixes the missing full names for acsc and asec.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4264, "tokens_out": 96, "seconds": 1.1004245281219482, "cost": 0.00075944}

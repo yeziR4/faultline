@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"lib/matplotlib/colors.py\"],\"why\":\"The error originates from LogNorm.__call__ in colors.py, which raises ValueError when vmin/vmax are None or invalid after the norm is reassigned; fixing the norm handling here resolves the issue.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4838, "tokens_out": 213, "seconds": 1.415649175643921, "cost": 0.00089914}

@@ -1,0 +1,1 @@
+{"text": "{\n    \"files\": [\"sympy/functions/elementary/hyperbolic.py\"],\n    \"why\": \"The recursion occurs in the hyperbolic function handling (cosh/is_zero) and fixing its zero\u2011checking logic resides in this file\"\n}", "model": "openai/gpt-oss-120b", "tokens_in": 3423, "tokens_out": 111, "seconds": 1.569462537765503, "cost": 0.0012084}

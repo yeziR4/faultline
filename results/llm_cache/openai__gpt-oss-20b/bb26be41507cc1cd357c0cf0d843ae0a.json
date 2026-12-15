@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/combinatorics/permutations.py\"],\"why\":\"The bug occurs in the Permutation constructor which is defined in sympy/combinatorics/permutations.py\"}", "model": "openai/gpt-oss-20b", "tokens_in": 4368, "tokens_out": 78, "seconds": 1.7384698390960693, "cost": 0.0007706400000000001}

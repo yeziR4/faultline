@@ -1,0 +1,1 @@
+{"text": "{\"files\":[\"sympy/physics/vector/printing.py\"],\"why\":\"This file contains the pretty printer for vector expressions, which is responsible for the incorrect formatting and baseline alignment reported.\"}", "model": "openai/gpt-oss-20b", "tokens_in": 3991, "tokens_out": 98, "seconds": 1.6865699291229248, "cost": 0.00071375}
